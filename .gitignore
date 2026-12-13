@@ -1,0 +1,8 @@
+# Entregáveis pagos (PDFs) e arquivos fonte pesados não devem ir para o repositório do site
+entregavel/
+mockups/
+_next/
+
+# Arquivos temporários de sistema
+.DS_Store
+Thumbs.db
