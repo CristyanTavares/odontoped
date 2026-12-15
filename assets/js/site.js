@@ -10,18 +10,18 @@
     metaPixelId: '', // Ex: '123456789012345' (deixe vazio até configurar o Pixel de Odontopediatria)
     basic: {
       name: 'Edição Essencial — Atlas Visual de Odontopediatria Clínica Vol. 1',
-      price: 37.9,
-      checkoutUrl: '#checkout-essencial' // Substitua pelo link real de checkout
+      price: 27.9,
+      checkoutUrl: 'https://pay.wiapy.com/6b207d08d7ccec9ebaf35b65'
     },
     upgrade: {
       name: 'Coleção Completa (oferta no pop-up) — Atlas Vol. 1 + 3 Guias Práticos',
-      price: 47.9,
-      checkoutUrl: '#checkout-upgrade' // Substitua pelo link real de checkout
+      price: 37.9,
+      checkoutUrl: 'https://pay.wiapy.com/EECzKJN6mN'
     },
     complete: {
       name: 'Coleção Completa — Atlas Vol. 1 + 3 Guias Práticos (270 páginas)',
-      price: 57.9,
-      checkoutUrl: '#checkout-completo' // Substitua pelo link real de checkout
+      price: 47.9,
+      checkoutUrl: 'https://pay.wiapy.com/Iy8I1m-il0o'
     }
   };
 
