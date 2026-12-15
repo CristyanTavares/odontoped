@@ -7,7 +7,7 @@
    */
   const OFFER_CONFIG = {
     currency: 'BRL',
-    metaPixelId: '', // Ex: '123456789012345' (deixe vazio até configurar o Pixel de Odontopediatria)
+    metaPixelId: '2358726418251977',
     basic: {
       name: 'Edição Essencial — Atlas Visual de Odontopediatria Clínica Vol. 1',
       price: 27.9,
